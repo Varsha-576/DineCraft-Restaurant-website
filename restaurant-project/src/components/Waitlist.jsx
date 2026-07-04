@@ -8,7 +8,7 @@ function Waitlist() {
   ];
 
   return (
-    <section className="waitlist">
+    <section id="dashboard"className="waitlist">
       <h2>Today's Waitlist</h2>
 
       {waitlist.map((person, index) => (

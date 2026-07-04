@@ -32,7 +32,7 @@ function BookingForm() {
   }
 
   return (
-    <section className="booking">
+    <section id="reservation"className="booking">
       <h2>Book Your Table</h2>
 
       <form onSubmit={handleSubmit}>
@@ -61,6 +61,15 @@ function BookingForm() {
           value={time}
           onChange={(e) => setTime(e.target.value)}
         />
+        <select>
+        <option>Select Table</option>
+        <option>Table 1</option>
+        <option>Table 2 (Reserved)</option>
+        <option>Table 3</option>
+        <option>Table 4 (Reserved)</option>
+        <option>Table 5</option>
+       </select>
+
 
         <button type="submit">Reserve Table</button>
       </form>
